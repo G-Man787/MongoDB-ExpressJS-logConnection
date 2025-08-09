@@ -1,51 +1,39 @@
 # MIU-MSD-CS566-2022-07-Final-Project-Requirement
-Duration (2 weeks): 06/20/2022 - 07/01/2022 
 
-## Project topic 
+Duration (2 weeks): 06/20/2022 - 07/01/2022
 
-Select your own project you are enthusiastic about.  
+## Project topic
 
-## Technology 
+Select your own project you are enthusiastic about.
 
-* Frontend 
+## Technology
 
-	Web: React or Angular 
+- Frontend
 
-	Mobile: React Native 
+  Web: React or Angular
 
-	You should use CSS for your front end. If you implement a web application, please check the responsive web. 
+  Mobile: React Native
 
-* Backend 
+  You should use CSS for your front end. If you implement a web application, please check the responsive web.
 
-	NodeJS Express 
+- Backend
 
-* Database 
+  NodeJS Express
 
-	MongoDB 
+- Database
 
-* Deployment  
+  MongoDB
 
-	Use cloud (AWS, Azure, Google cloud...) to deploy your application. In the case of mobile applications, you can show me by running the app on your mobile or computer, however, you need to deploy the backend and database to cloud. 
+- Deployment
 
-## Daily – Scrum master 
+  Use cloud (AWS, Azure, Google cloud...) to deploy your application. In the case of mobile applications, you can show me by running the app on your mobile or computer, however, you need to deploy the backend and database to cloud.
 
-After starting your project, you should report in the file report.md every morning at 9:00 AM.  
+## Daily – Scrum master
 
-* What did you do yesterday? 
+After starting your project, you should report in the file report.md every morning at 9:00 AM.
 
-* What are you going to do today? 
+- What did you do yesterday?
 
-* Is there any block? 
+- What are you going to do today?
 
-## Timeline 
-I will send the exact time by email to each person.
-* 06/21/2022: Report the project topic (15 minutes) 
-
-* 06/22/2022: Report on the design (Frontend/Backend/Database) (15 minutes) 
-
-* 06/30/2022: Push the final code to github 
-
-* 07/01/2022: Present the project (20 minutes) 
-
-
-I am available from 10:00 AM – 12:00 PM, Mon – Fri. Please send any question in advance. I will give you a call back if needed. 
+- Is there any block?
