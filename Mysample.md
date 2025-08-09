@@ -1,23 +1,18 @@
-# Build an application for scheduling my weekly exercise and nutrition.
+# Build an application for Log page
+
 Auth
 Login
 Logout
 Signup
 App functions
 user
-# Create/Read/Delete/Update exercise and nutration.
+
+# Create/Read/Delete/Update Users
+
 Regular user
-List of exercise
-list of nutration
-Search an exercise
-Search nutration
-Add exercise to weekly schedul
-Add nutration to each exercise
-Delete exercise from weekly schedule
-Delete nutration from weekly schedule
-# Special functions
-warning of missing schedule/pop up message
+
 # Technology
+
 Frontend: Angular
 Backend: NodeJS Express, Mongoose, Cors, bcrypt for hashing, jwt
 Database: MongoDB

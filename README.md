@@ -12,8 +12,6 @@ Select your own project you are enthusiastic about.
 
   Web: React or Angular
 
-  Mobile: React Native
-
   You should use CSS for your front end. If you implement a web application, please check the responsive web.
 
 - Backend
@@ -26,7 +24,7 @@ Select your own project you are enthusiastic about.
 
 - Deployment
 
-  Use cloud (AWS, Azure, Google cloud...) to deploy your application. In the case of mobile applications, you can show me by running the app on your mobile or computer, however, you need to deploy the backend and database to cloud.
+  Use cloud (AWS, Azure, Google cloud...) to deploy your application. You need to deploy the backend and database to cloud.
 
 ## Daily – Scrum master
 
